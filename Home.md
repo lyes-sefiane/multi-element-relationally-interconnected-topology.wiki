@@ -1,6 +1,6 @@
 <H1 align="center"> Welcome to the M.E.R.I.T!<br/>
 Multi-Element Relationally Interconnected Topology<br/>
-Inspired From The Ethernet Switching : Spanning Tree Protocol (STP) Concepts
+Based On The Spanning Tree Protocol (STP) Concepts
 </H1>
 
 <p align="center">
