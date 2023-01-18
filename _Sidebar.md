@@ -25,7 +25,7 @@ Table Of Contents
 		* [Indexes ☝️][data-and-schema-modelig]
 		* [Server Administration ⚙️][server-administration]
   * [Technology Stack 📚][technology-stack]
-  * [Network Elements][network-elements]
+  * [Network Elements 🌨][network-elements]
   * [Network Graph 🌟][network-graph]	
 
 [home]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki
