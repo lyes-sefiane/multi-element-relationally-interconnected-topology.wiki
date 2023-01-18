@@ -16,7 +16,7 @@ Table Of Contents
        * [Custom Spring Events ☃️][Implementing-Custom-Spring-Events]
        * [Async and Filtering Events 🚦][Async-and-Filtering-Events]
        * [Transaction Bound Events 💫][Transaction-Bound-Events]
-    * [Apache Kafka ❄️][apache-fafka-building-scalable-applications]
+    * [Apache Kafka ❄️][apache-kafka-building-scalable-applications]
 		* [Getting Started 🌞][getting-started-kafka]
 		* [Using The Kafka Command Line ⌨️][command-line]
 		* [Kafka Partitions and Groups 🧙🏽‍♂️][kafka-partitions-and-groups]
@@ -46,7 +46,7 @@ Table Of Contents
 [Async-and-Filtering-Events]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Async-and-Filtering-Events-%F0%9F%9A%A6
 [Transaction-Bound-Events]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Transaction-Bound-Events-%F0%9F%92%AB
 
-[apache-fafka-building-scalable-applications]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Apache-Kafka-:-Building-Scalable-Applications-%E2%9D%84%EF%B8%8F
+[apache-kafka-building-scalable-applications]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Apache-Kafka-Building-Scalable-Applications-%E2%9D%84%EF%B8%8F
 [getting-started-kafka]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Getting-Started-%F0%9F%8C%9E
 [command-line]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Using-The-Kafka-Command-Line-%E2%8C%A8%EF%B8%8F
 [kafka-partitions-and-groups]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Kafka-Partitions-and-Groups-%F0%9F%A7%99%F0%9F%8F%BD%E2%80%8D%E2%99%82%EF%B8%8F
