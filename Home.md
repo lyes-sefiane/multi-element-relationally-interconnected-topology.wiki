@@ -12,8 +12,8 @@ Table Of Contents
     * [The Twelve Factor App Methodology 🔥][12-factor]
     * [The SOLID Design Principles 👨‍🎓][solid]
     * [Spring : Application Events 🎆][Spring-Application-Events]
-       * [Exploring the Power of Spring Events 🦸🏼‍♂️][Exploring-the-Power-of-Spring-Events]
-       * [Implementing Custom Spring Events ☃️][Implementing-Custom-Spring-Events]
+       * [The Power of Spring Events 🦸🏼‍♂️][Exploring-the-Power-of-Spring-Events]
+       * [Custom Spring Events ☃️][Implementing-Custom-Spring-Events]
        * [Async and Filtering Events 🚦][Async-and-Filtering-Events]
        * [Transaction Bound Events 💫][Transaction-Bound-Events]
     * [Apache Kafka ❄️][apache-fafka-building-scalable-applications]
@@ -40,7 +40,7 @@ Table Of Contents
 [12-factor]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/The-Twelve-Factor-App-Methodology-%F0%9F%94%A5
 [solid]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/The-SOLID-Design-Principles-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93
 
-[Spring-Application-Events]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Spring-:-Application-Events-%F0%9F%8E%86
+[Spring-Application-Events]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Spring-Application-Events-%F0%9F%8E%86
 [Exploring-the-Power-of-Spring-Events]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Exploring-the-Power-of-Spring-Events-%F0%9F%A6%B8%F0%9F%8F%BC%E2%80%8D%E2%99%82%EF%B8%8F
 [Implementing-Custom-Spring-Events]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Implementing-Custom-Spring-Events-%E2%98%83%EF%B8%8F
 [Async-and-Filtering-Events]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Async-and-Filtering-Events-%F0%9F%9A%A6
