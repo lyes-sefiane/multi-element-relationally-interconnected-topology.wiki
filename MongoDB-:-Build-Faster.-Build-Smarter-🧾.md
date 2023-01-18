@@ -8,7 +8,6 @@ Table Of Contents
 
 
 
-[learning-mongo-db]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/MongoDB-%F0%9F%A7%BE
 [getting-started]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Getting-Started-%F0%9F%98%88
 [documents-and-collections]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Documents-and-Collections-%F0%9F%97%8E
 [querying]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Querying-%F0%9F%8F%B9
