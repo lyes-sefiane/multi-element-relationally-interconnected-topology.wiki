@@ -8,7 +8,6 @@ Multi-Element Relationally Interconnected Topology<br/>
 
 Table Of Contents
 
-  * [Home][home]
   * [Prerequisites 👽][prerequisites]
     * [The Twelve Factor App Methodology 🔥][12-factor]
     * [The SOLID Design Principles 👨‍🎓][solid]
