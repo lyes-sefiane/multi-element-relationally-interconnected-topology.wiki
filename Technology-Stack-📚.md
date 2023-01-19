@@ -51,18 +51,18 @@ _These features work together to provide you with a tool that allows you to set 
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/Spring Data JPA.png" width="10%"/>
 </p>
 
-Spring Data’s mission is to provide a familiar and consistent, Spring-based programming model for data access while still retaining the special traits of the underlying data store.
+"_Spring Data’s mission is to provide a familiar and consistent, Spring-based programming model for data access while still retaining the special traits of the underlying data store._"
 
-It makes it easy to use data access technologies, relational and non-relational databases, map-reduce frameworks, and cloud-based data services. This is an umbrella project which contains many subprojects that are specific to a given database. The projects are developed by working together with many of the companies and developers that are behind these exciting technologies. [[7]](https://spring.io/projects/spring-data)
+"_It makes it easy to use data access technologies, relational and non-relational databases, map-reduce frameworks, and cloud-based data services. This is an umbrella project which contains many subprojects that are specific to a given database. The projects are developed by working together with many of the companies and developers that are behind these exciting technologies._" [[7]](https://spring.io/projects/spring-data)
 
 
 ## Spring Data Redis
 
-_Spring Data Redis, part of the larger Spring Data family, provides easy configuration and access to Redis from Spring applications. It offers both low-level and high-level abstractions for interacting with the store, freeing the user from infrastructural concerns._ [[8]](https://spring.io/projects/spring-data-redis)
+"_Spring Data Redis, part of the larger Spring Data family, provides easy configuration and access to Redis from Spring applications. It offers both low-level and high-level abstractions for interacting with the store, freeing the user from infrastructural concerns._" [[8]](https://spring.io/projects/spring-data-redis)
 
 ## Spring Data MongoDB
 
-_Spring Data for [MongoDB](https://www.mongodb.org/) is part of the umbrella Spring Data project which aims to provide a familiar and consistent Spring-based programming model for new datastores while retaining store-specific features and capabilities._ [[9]](https://spring.io/projects/spring-data-mongodb)
+"_Spring Data for [MongoDB](https://www.mongodb.org/) is part of the umbrella Spring Data project which aims to provide a familiar and consistent Spring-based programming model for new datastores while retaining store-specific features and capabilities._" [[9]](https://spring.io/projects/spring-data-mongodb)
 
 ## Spring Data JPA
 
