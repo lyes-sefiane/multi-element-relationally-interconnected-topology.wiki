@@ -4,6 +4,7 @@
 * [Spring Data](#spring-data)
 * [Spring for Apache Kafka](#spring-for-apache-kafka)
 * [Spring HATEOAS](#spring-hateoas)
+* [Redis](#redis)
 * [Hibernate](#hibernate)
 * [PostgreSQL](#postgresql)
 * [Oracle SQL Developer Data Modeler](#oracle-sql-developer-data-modeler)
@@ -78,6 +79,12 @@ _"Spring Data JPA, part of the larger Spring Data family, makes it easy to easil
 # Spring HATEOAS
 
 "_Spring HATEOAS provides some APIs to ease creating REST representations that follow the HATEOAS principle when working with Spring and especially Spring MVC. The core problem it tries to address is link creation and representation assembly._" [[12]](https://spring.io/projects/spring-hateoas)
+
+# Redis
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/hibernate.png" width="20%"/>
+</p>
 
 # Hibernate
 <p align="center">
