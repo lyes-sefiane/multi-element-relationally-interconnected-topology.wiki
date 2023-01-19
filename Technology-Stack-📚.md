@@ -4,9 +4,10 @@
 * [Spring Data](#spring-data)
 * [Spring for Apache Kafka](#spring-for-apache-kafka)
 * [Spring HATEOAS](#spring-hateoas)
-* [Redis](#redis)
 * [Hibernate](#hibernate)
+* [Redis](#redis)
 * [PostgreSQL](#postgresql)
+* [MongoDB](#mongodb)
 * [Oracle SQL Developer Data Modeler](#oracle-sql-developer-data-modeler)
 * [Flyway](#flyway)
 * [JUnit 5](#junit-5)
@@ -80,12 +81,6 @@ _"Spring Data JPA, part of the larger Spring Data family, makes it easy to easil
 
 "_Spring HATEOAS provides some APIs to ease creating REST representations that follow the HATEOAS principle when working with Spring and especially Spring MVC. The core problem it tries to address is link creation and representation assembly._" [[12]](https://spring.io/projects/spring-hateoas)
 
-# Redis
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/hibernate.png" width="20%"/>
-</p>
-
 # Hibernate
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/hibernate.png" width="20%"/>
@@ -95,12 +90,27 @@ _"Hibernate ORM enables developers to more easily write applications whose data 
 
 _"In addition to its own "native" API, Hibernate is also an implementation of the Java Persistence API (JPA) specification. As such, it can be easily used in any environment supporting JPA including Java SE applications, Java EE application servers, Enterprise OSGi containers, etc."_ [[4]](https://hibernate.org/)
 
+# Redis
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/multi-element-relationally-interconnected-topology/images/redis.png" width="45%"/>
+</p>
+
+"_Redis is an open source (BSD licensed), in-memory data structure store used as a database, cache, message broker, and streaming engine. Redis provides [data structures](https://redis.io/docs/data-types/) such as [strings](https://redis.io/docs/data-types/strings/), [hashes](https://redis.io/docs/data-types/hashes/), [lists](https://redis.io/docs/data-types/lists/), [sets](https://redis.io/docs/data-types/lists/), [sorted sets](https://redis.io/docs/data-types/sorted-sets/) with range queries, [bitmaps](https://redis.io/docs/data-types/bitmaps/), [hyperloglogs](https://redis.io/docs/data-types/hyperloglogs/), [geospatial indexes](https://redis.io/docs/data-types/geospatial/), and [streams](https://redis.io/docs/data-types/streams/). Redis has built-in [replication](https://redis.io/topics/replication), [Lua scripting](https://redis.io/commands/eval), [LRU eviction](https://redis.io/docs/reference/eviction/), [transactions](https://redis.io/topics/transactions), and different levels of [on-disk persistence](https://redis.io/topics/persistence), and provides high availability via [Redis Sentinel](https://redis.io/topics/sentinel) and automatic partitioning with [Redis Cluster](https://redis.io/topics/cluster-tutorial)._" [[13]](https://redis.io/docs/about/)
+
 # PostgreSQL
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/postgreSQL.png" width="50%"/>
 </p>
 
 PostgreSQL[[5]](https://hub.docker.com/r/ubuntu/postgres) [[6]](https://hub.docker.com/r/ubuntu/postgres) is a powerful, open source object-relational database system. It is fully ACID compliant, has full support for foreign keys, joins, views, triggers, and stored procedures (in multiple languages). It includes most SQL:2008 data types, including INTEGER, NUMERIC, BOOLEAN, CHAR, VARCHAR, DATE, INTERVAL, and TIMESTAMP. It also supports storage of binary large objects, including pictures, sounds, or video. It has native programming interfaces for C, C++, Java, .Net, Perl, Python, Ruby, Tcl, ODBC, among others, and exceptional documentation.
+
+# MongoDB
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/oracle-sql-developer-data-modeler.png" width="15%"/>
+</p>
+
 
 # Oracle SQL Developer Data Modeler
 <p align="center">
