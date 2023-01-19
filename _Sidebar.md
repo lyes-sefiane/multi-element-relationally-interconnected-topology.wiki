@@ -25,6 +25,7 @@ Table Of Contents
 		* [Indexes ☝️][data-and-schema-modelig]
 		* [Server Administration ⚙️][server-administration]
   * [Technology Stack 📚][technology-stack]
+  * [Definitions 🫀][definitions]
   * [Network Elements 🌨][network-elements]
   * [Network Graph 🌟][network-graph]	
 
@@ -59,5 +60,6 @@ Table Of Contents
 
 
 [technology-stack]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Technology-Stack-%F0%9F%93%9A 
+[definitions]: https://github.com/lyes-s/network-device-inventory/wiki/Definitions
 [network-elements]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-Service-%F0%9F%A7%BE
 [network-graph]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Network-Graph%F0%9F%8C%9F
