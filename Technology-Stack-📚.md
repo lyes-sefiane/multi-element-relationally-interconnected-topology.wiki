@@ -1,6 +1,7 @@
 **Table Of Contents**
+* [Spring Cloud](#spring-cloud)
 * [Spring Boot](#spring-boot)
-* [Spring Data JPA](#spring-data-jpa)
+* [Spring Data](#spring-data)
 * [Hibernate](#hibernate)
 * [PostgreSQL](#postgresql)
 * [Oracle SQL Developer Data Modeler](#oracle-sql-developer-data-modeler)
@@ -9,6 +10,23 @@
 * [Mockito](#mockito)
 * [Docker](#docker)
 * [Docker Compose](#docker-compose)
+
+# Spring Cloud
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/Spring%20Cloud.png" width="20%"/>
+</p>
+
+"Spring Cloud allows developers to implement things such as distributed configuration, service registration, load balancing, the circuit breaker pattern, and more. It provides these tools to implement many common patterns in distributed systems." [[1]](https://spring.io/projects/spring-cloud)
+
+## Spring Cloud Gateway
+
+"Spring Cloud Gateway provides a library for building API gateways on top of Spring and Java. It provides a flexible way of routing requests based on a number of criteria, as well as focuses on cross-cutting concerns such as security, resiliency, and monitoring." [[2]](https://tanzu.vmware.com/developer/guides/spring/scg-what-is/) [[3]](https://spring.io/projects/spring-cloud-gateway)
+
+## Spring Cloud Consul
+
+"Spring Cloud Consul provides Consul integrations for Spring Boot apps through autoconfiguration and binding to the Spring Environment and other Spring programming model idioms. With a few simple annotations you can quickly enable and configure the common patterns inside your application and build large distributed systems with Hashicorp’s Consul." [[4]](https://spring.io/projects/spring-cloud-consul)
+
 
 # Spring Boot
 <p align="center">
@@ -25,12 +43,28 @@ _Java Spring Boot (Spring Boot) is a tool that makes developing web application 
 
 3. The ability to create standalone applications
 ```
-_These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" [[1]](https://www.ibm.com/cloud/learn/java-spring-boot) [[2]](https://spring.io/projects/spring-boot).
+_These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" [[5]](https://www.ibm.com/cloud/learn/java-spring-boot) [[6]](https://spring.io/projects/spring-boot).
 
-# Spring Data JPA
+# Spring Data
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/Spring Data JPA.png" width="10%"/>
 </p>
+
+Spring Data’s mission is to provide a familiar and consistent, Spring-based programming model for data access while still retaining the special traits of the underlying data store.
+
+It makes it easy to use data access technologies, relational and non-relational databases, map-reduce frameworks, and cloud-based data services. This is an umbrella project which contains many subprojects that are specific to a given database. The projects are developed by working together with many of the companies and developers that are behind these exciting technologies. [[7]](https://spring.io/projects/spring-data)
+
+
+## Spring Data Redis
+
+_Spring Data Redis, part of the larger Spring Data family, provides easy configuration and access to Redis from Spring applications. It offers both low-level and high-level abstractions for interacting with the store, freeing the user from infrastructural concerns._ [[8]](https://spring.io/projects/spring-data-redis)
+
+## Spring Data MongoDB
+
+_Spring Data for [MongoDB](https://www.mongodb.org/) is part of the umbrella Spring Data project which aims to provide a familiar and consistent Spring-based programming model for new datastores while retaining store-specific features and capabilities._ [[9]](https://spring.io/projects/spring-data-mongodb)
+
+## Spring Data JPA
 
 _"Spring Data JPA, part of the larger Spring Data family, makes it easy to easily implement JPA based repositories. This module deals with enhanced support for JPA based data access layers. It makes it easier to build Spring-powered applications that use data access technologies."_ [[3]](https://spring.io/projects/spring-data-jpa#overview)
 
