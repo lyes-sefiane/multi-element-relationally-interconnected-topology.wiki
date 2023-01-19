@@ -9,6 +9,7 @@
 * [PostgreSQL](#postgresql)
 * [MongoDB](#mongodb)
 * [Oracle SQL Developer Data Modeler](#oracle-sql-developer-data-modeler)
+* [Apache Kafka](#apache-kafka)
 * [Flyway](#flyway)
 * [JUnit 5](#junit-5)
 * [Mockito](#mockito)
@@ -119,7 +120,15 @@ PostgreSQL[[14]](https://hub.docker.com/r/ubuntu/postgres) [[15]](https://hub.do
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/oracle-sql-developer-data-modeler.png" width="15%"/>
 </p>
 
-_"Oracle SQL Developer Data Modeler is a free graphical tool that enhances productivity and simplifies data modeling tasks. Using Oracle SQL Developer Data Modeler users can create, browse and edit, logical, relational, physical, multi-dimensional, and data type models. The Data Modeler provides forward and reverse engineering capabilities and supports collaborative development through integrated source code control. The Data Modeler can be used in both traditional and in Cloud environments"_ [[7]](https://www.oracle.com/database/technologies/appdev/datamodeler.html)
+_"Oracle SQL Developer Data Modeler is a free graphical tool that enhances productivity and simplifies data modeling tasks. Using Oracle SQL Developer Data Modeler users can create, browse and edit, logical, relational, physical, multi-dimensional, and data type models. The Data Modeler provides forward and reverse engineering capabilities and supports collaborative development through integrated source code control. The Data Modeler can be used in both traditional and in Cloud environments"_ [[17]](https://www.oracle.com/database/technologies/appdev/datamodeler.html)
+
+# Apache Kafka 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/multi-element-relationally-interconnected-topology/images/apache-kafka.png" width="50%"/>
+</p>
+
+"_Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications._" [[18]](https://kafka.apache.org/)
+
 
 # Flyway
 <p align="center">
