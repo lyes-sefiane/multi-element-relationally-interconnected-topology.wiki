@@ -10,6 +10,7 @@
 * [MongoDB](#mongodb)
 * [Oracle SQL Developer Data Modeler](#oracle-sql-developer-data-modeler)
 * [Apache Kafka](#apache-kafka)
+* [HashiCorp Consul](#hashicorp-consul)
 * [Flyway](#flyway)
 * [JUnit 5](#junit-5)
 * [Mockito](#mockito)
@@ -129,34 +130,41 @@ _"Oracle SQL Developer Data Modeler is a free graphical tool that enhances produ
 
 "_Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications._" [[18]](https://kafka.apache.org/)
 
+# HashiCorp Consul
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/hashicorp-consul.png" width="50%"/>
+</p>
+
+"Consul is a service mesh solution providing a full featured control plane with service discovery, configuration, and segmentation functionality. Each of these features can be used individually as needed, or they can be used together to build a full service mesh." [[19]](https://www.consul.io/docs/intro)
 
 # Flyway
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/Flyway.png" width="25%"/>
 </p>
 
-_"Flyway is an open-source database migration tool. It strongly favors simplicity and convention over configuration."_ [[8]](https://flywaydb.org/documentation/)
+_"Flyway is an open-source database migration tool. It strongly favors simplicity and convention over configuration."_ [[20]](https://flywaydb.org/documentation/)
 
 # JUnit 5
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/junit-5.png" width="25%"/>
 </p>
 
-_"JUnit 5 is the next generation of JUnit. The goal is to create an up-to-date foundation for developer-side testing on the JVM. This includes focusing on Java 8 and above, as well as enabling many different styles of testing."_ [[9]](https://junit.org/junit5/)
+_"JUnit 5 is the next generation of JUnit. The goal is to create an up-to-date foundation for developer-side testing on the JVM. This includes focusing on Java 8 and above, as well as enabling many different styles of testing."_ [[21]](https://junit.org/junit5/)
 
 # Mockito
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images//mockito.png" width="40%"/>
 </p>
 
-_"Mockito is a mocking framework that tastes really good. It lets you write beautiful tests with a clean & simple API. Mockito doesn’t give you hangover because the tests are very readable and they produce clean verification errors."_ [[10]](https://site.mockito.org/)
+_"Mockito is a mocking framework that tastes really good. It lets you write beautiful tests with a clean & simple API. Mockito doesn’t give you hangover because the tests are very readable and they produce clean verification errors."_ [[22]](https://site.mockito.org/)
 
 # Docker
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/docker.png" width="25%"/>
 </p>
 
-"_Docker is an open source containerization platform. It enables developers to package applications into containers standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment._" [[11]](https://www.ibm.com/cloud/learn/docker) 
+"_Docker is an open source containerization platform. It enables developers to package applications into containers standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment._" [[23]](https://www.ibm.com/cloud/learn/docker) 
 
 
 # Docker Compose
@@ -164,4 +172,4 @@ _"Mockito is a mocking framework that tastes really good. It lets you write beau
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/docker-compose.png" width="40%"/>
 </p>
 
-"_Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services. Then, with a single command, you create and start all the services from your configuration._" [[12]](https://docs.docker.com/compose/) 
+"_Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services. Then, with a single command, you create and start all the services from your configuration._" [[24]](https://docs.docker.com/compose/) 
