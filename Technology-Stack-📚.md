@@ -103,13 +103,15 @@ _"In addition to its own "native" API, Hibernate is also an implementation of th
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/postgreSQL.png" width="50%"/>
 </p>
 
-PostgreSQL[[5]](https://hub.docker.com/r/ubuntu/postgres) [[6]](https://hub.docker.com/r/ubuntu/postgres) is a powerful, open source object-relational database system. It is fully ACID compliant, has full support for foreign keys, joins, views, triggers, and stored procedures (in multiple languages). It includes most SQL:2008 data types, including INTEGER, NUMERIC, BOOLEAN, CHAR, VARCHAR, DATE, INTERVAL, and TIMESTAMP. It also supports storage of binary large objects, including pictures, sounds, or video. It has native programming interfaces for C, C++, Java, .Net, Perl, Python, Ruby, Tcl, ODBC, among others, and exceptional documentation.
+PostgreSQL[[14]](https://hub.docker.com/r/ubuntu/postgres) [[15]](https://hub.docker.com/r/ubuntu/postgres) is a powerful, open source object-relational database system. It is fully ACID compliant, has full support for foreign keys, joins, views, triggers, and stored procedures (in multiple languages). It includes most SQL:2008 data types, including INTEGER, NUMERIC, BOOLEAN, CHAR, VARCHAR, DATE, INTERVAL, and TIMESTAMP. It also supports storage of binary large objects, including pictures, sounds, or video. It has native programming interfaces for C, C++, Java, .Net, Perl, Python, Ruby, Tcl, ODBC, among others, and exceptional documentation.
 
 # MongoDB
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/oracle-sql-developer-data-modeler.png" width="15%"/>
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/multi-element-relationally-interconnected-topology/images/mongodb.png" width="20%"/>
 </p>
+
+"_MongoDB is a source-available cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with optional schemas._" [[16]](https://www.mongodb.com/)
 
 
 # Oracle SQL Developer Data Modeler
