@@ -2,6 +2,8 @@
 * [Spring Cloud](#spring-cloud)
 * [Spring Boot](#spring-boot)
 * [Spring Data](#spring-data)
+* [Spring for Apache Kafka](#spring-for-apache-kafka)
+* [Spring HATEOAS](#spring-hateoas)
 * [Hibernate](#hibernate)
 * [PostgreSQL](#postgresql)
 * [Oracle SQL Developer Data Modeler](#oracle-sql-developer-data-modeler)
@@ -66,7 +68,16 @@ _These features work together to provide you with a tool that allows you to set 
 
 ## Spring Data JPA
 
-_"Spring Data JPA, part of the larger Spring Data family, makes it easy to easily implement JPA based repositories. This module deals with enhanced support for JPA based data access layers. It makes it easier to build Spring-powered applications that use data access technologies."_ [[3]](https://spring.io/projects/spring-data-jpa#overview)
+_"Spring Data JPA, part of the larger Spring Data family, makes it easy to easily implement JPA based repositories. This module deals with enhanced support for JPA based data access layers. It makes it easier to build Spring-powered applications that use data access technologies."_ [[10]](https://spring.io/projects/spring-data-jpa#overview)
+
+# Spring for Apache Kafka
+
+"_The Spring for Apache Kafka (spring-kafka) project applies core Spring concepts to the development of Kafka-based messaging solutions. It provides a "template" as a high-level abstraction for sending messages. It also provides support for Message-driven POJOs with @KafkaListener annotations and a "listener container". These libraries promote the use of dependency injection and declarative. In all of these cases, you will see similarities to the JMS support in the Spring Framework and RabbitMQ support in Spring AMQP._" [[11]](https://spring.io/projects/spring-kafka)
+
+
+# Spring HATEOAS
+
+"_Spring HATEOAS provides some APIs to ease creating REST representations that follow the HATEOAS principle when working with Spring and especially Spring MVC. The core problem it tries to address is link creation and representation assembly._" [[12]](https://spring.io/projects/spring-hateoas)
 
 # Hibernate
 <p align="center">
