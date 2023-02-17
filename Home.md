@@ -48,7 +48,7 @@ How can they achieve this ? [[2]](https://numly.io/blog/what-organizations-must-
 
 - Deliver world-class innovation
 - Focus on building a strong diversity culture 
-- Grow a strong cross-functional [ Teams x Domains ]
+- Grow strong cross-functional [ Teams x Domains ]
 
 There are three types of R&D [[3]](https://www.carboncollective.co/sustainable-investing/research-development-rd)
 
