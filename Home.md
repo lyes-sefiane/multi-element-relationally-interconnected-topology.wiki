@@ -38,6 +38,8 @@ Table Of Contents
 
 # Introduction
 
+> R&D isn't a title or a label. It's a mindset 😉.
+
 ## Preamble
 
 Research and development (Aka R&D) includes activities that companies undertake to innovate and introduce new products and services. It is often the first stage in the development process. The goal is typically to take new products and services to market and add to the company's bottom line.[[1]](https://www.investopedia.com/terms/r/randd.asp)
