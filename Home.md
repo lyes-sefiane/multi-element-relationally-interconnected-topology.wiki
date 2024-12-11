@@ -1,10 +1,8 @@
+<H1 align="center"> Welcome to the Multi-Element Relationally Interconnected Topology Wiki!</H1>
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/multi-element-relationally-interconnected-topology/images/phoenix.png" width="50%">
 </p>
-
-<H1 align="center"> Welcome to the M.E.R.I.T!<br/>
-Multi-Element Relationally Interconnected Topology<br/>
-</H1>
 
 Table Of Contents
   * [Introduction](#introduction)
@@ -38,13 +36,11 @@ Table Of Contents
 
 # Introduction
 
-> R&D isn't a title or a label. It's a mindset 😉.
-
 ## Preamble
 
-Research and development (Aka R&D) includes activities that companies undertake to innovate and introduce new products and services. It is often the first stage in the development process. The goal is typically to take new products and services to market and add to the company's bottom line.[[1]](https://www.investopedia.com/terms/r/randd.asp)
+Research and development includes activities that companies undertake to innovate and introduce new products and services. It is often the first stage in the development process. The goal is typically to take new products and services to market and add to the company's bottom line.[[1]](https://www.investopedia.com/terms/r/randd.asp)
 
-To stay ahead of the curve, organizations have to boost the innovation culture in their R&D teams to make it stronger. 
+To stay ahead of the curve, organizations have to boost the innovation culture in their Research and development teams to make it stronger. 
 
 How can they achieve this ? [[2]](https://numly.io/blog/what-organizations-must-do-to-create-innovation-culture-and-grow-strong-r-d-teams/)
 
@@ -52,7 +48,7 @@ How can they achieve this ? [[2]](https://numly.io/blog/what-organizations-must-
 - Focus on building a strong diversity culture 
 - Grow strong cross-functional [ Teams x Domains ]
 
-There are three types of R&D [[3]](https://www.carboncollective.co/sustainable-investing/research-development-rd)
+There are three types of Research and development [[3]](https://www.carboncollective.co/sustainable-investing/research-development-rd)
 
 - Basic Research
 - Applied Research
@@ -63,15 +59,15 @@ This is where I focused my efforts in past 5 years with Ciena's Service Organiza
 
 ## Problematic
 
-Under certain circumstances, the access to organizations labeled 'R&D' requires commonly what we may call 'the merit' and this is regardless the type of R&D, the geographical localization, the citizenship and the age of the candidate etc...
+Under certain circumstances, the access to organizations labeled 'R&D' requires commonly what we may call 'the merit' and this is regardless the type of research and development, the geographical localization, the citizenship and the age of the candidate etc...
 
-How to earn this 'merit' in order to work with any R&D type through time and space ? 
+How to earn this 'merit' in order to work with any research and development type through the time and the space ? 
 
 ## Solution
 
-> “Merit, however inconsiderable, should be sought for and rewarded. Methods are the master of masters.” ~ Charles Maurice de Talleyrand
+> “Merit, however inconsiderable, should be sought for and rewarded. Methods are the master of masters.” ~ [ Charles Maurice de Talleyrand ]
 
-Based on Charles Maurice de Talleyrand quote I have decided to design & implement it. M.E.R.I.T : The Next-Gen Microservices based solution was born ! 
+Based on Charles Maurice de Talleyrand quote I have decided to design and implement it. M.E.R.I.T : Multi Element Relationally Interconnected Topology based solution was born ! 
 
 The Multi-Element Relationally Interconnected Topology aims to provide an answer to the following question : 
 
@@ -107,7 +103,7 @@ The microservice architecture enables the rapid, frequent and reliable delivery 
 * Messaging System : Kafka Cluster (3 brokers, 1 Zookeeper) to enable asynchronous messaging, resiliency and high availability of messages.  
 * Schema Registry : Confluent Schema Registry provides a RESTful interface for storing and retrieving Avro schema to prevent ill-formatted data from being published by enforcing a broker-side schema ID check during a write attempt.
 
-For more details, please refer to my GitHub repository : https://github.com/lyes-s/multi-element-relationally-interconnected-topology .
+For more details, please refer to my GitHub repository : https://github.com/lyes-sefiane/multi-element-relationally-interconnected-topology .
 
 [home]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki
 [prerequisites]: https://github.com/lyes-s/multi-element-relationally-interconnected-topology/wiki/Prerequisites-%F0%9F%91%BD
